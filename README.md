@@ -1,4 +1,4 @@
-Kawaru is a simple find-and-replace supporting both text and binary files
+Kawaru is a simple find-and-replace tool supporting both text and binary files
 
 ###### _Because I would always forget the `sed` syntax_
 
