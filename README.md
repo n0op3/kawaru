@@ -1,4 +1,24 @@
-Because I would always forget the `sed` syntax
+Kawaru is a simple find-and-replace supporting both text and binary files
+
+###### _Because I would always forget the `sed` syntax_
+
+# Usage
+```
+Usage: kawaru [OPTIONS] <REGEX> <REPLACEMENT> [DIRECTORY]
+
+Arguments:
+  <REGEX>        Regex to match
+  <REPLACEMENT>  Text to replace with
+  [DIRECTORY]    Directory or file to run on, if none, runs in the current one
+
+Options:
+      --help
+  -b, --binary             Whether to also replace the text in binary files
+  -h, --hidden             Whether to alter hidden files
+  -g, --git                Respects .gitignore and .git/info/exclude
+  -e, --exclude <EXCLUDE>  Regex to exclude files
+  -V, --version            Print version
+```
 
 # Installation
 ## Using flakes
