@@ -25,7 +25,7 @@ Options:
 Add the following to your `flake.nix`:
 ```nix
 {
-  inputs.kawaru.url = "github:n0op3/kawaru";
+  inputs.kawaru.url = "github:typedRem/kawaru";
   
   # ...
 }
@@ -33,10 +33,10 @@ Add the following to your `flake.nix`:
 
 ## Using `nix profile`
 ```sh
-nix profile add github:n0op3/kawaru
+nix profile add github:typedRem/kawaru
 ```
 
 ## From source
 ```sh
-git clone https://github.com/n0op3/kawaru && cd kawaru && cargo install --path .
+git clone https://github.com/typedRem/kawaru && cd kawaru && cargo install --path .
 ```
